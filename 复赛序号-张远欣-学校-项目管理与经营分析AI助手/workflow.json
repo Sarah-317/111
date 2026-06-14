@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "description": "工作流定义：描述需求A的处理流程与步骤",
+  "steps": [
+    {
+      "id": "step_01",
+      "name": "需求诊断",
+      "description": "分析客户需求，界定边界与最小验证路径"
+    },
+    {
+      "id": "step_02",
+      "name": "数据与规则处理",
+      "description": "整理项目数据，建立判断规则"
+    },
+    {
+      "id": "step_03",
+      "name": "AI辅助分析",
+      "description": "利用AI完成数据判断与报告生成"
+    },
+    {
+      "id": "step_04",
+      "name": "人工复核",
+      "description": "对AI产出进行人工确认与修正"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "description": "提交清单：列明本提交包中所有产出物及其路径",
+  "files": [
+    {
+      "path": "outputs/需求A_诊断报告.md",
+      "type": "report",
+      "description": "需求A诊断报告"
+    },
+    {
+      "path": "outputs/需求A_数据与规则处理.md",
+      "type": "data_rules",
+      "description": "需求A数据与规则处理记录"
+    },
+    {
+      "path": "outputs/需求A_人工复核记录.md",
+      "type": "review",
+      "description": "需求A人工复核记录"
+    },
+    {
+      "path": "evidence/evidence_map.json",
+      "type": "evidence_map",
+      "description": "证据索引文件"
+    }
+  ]
+}

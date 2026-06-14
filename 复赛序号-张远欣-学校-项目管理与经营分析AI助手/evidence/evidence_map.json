@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "description": "证据索引：映射诊断报告中的结论到对应证据材料",
+  "evidence": [
+    {
+      "id": "EV-001",
+      "category": "01_diagnosis",
+      "description": "（待填写：诊断阶段证据说明）",
+      "path": "01_diagnosis/"
+    },
+    {
+      "id": "EV-002",
+      "category": "02_sources",
+      "description": "（待填写：信息来源证据说明）",
+      "path": "02_sources/"
+    },
+    {
+      "id": "EV-003",
+      "category": "03_data_rules",
+      "description": "（待填写：数据与规则证据说明）",
+      "path": "03_data_rules/"
+    },
+    {
+      "id": "EV-004",
+      "category": "04_ai_process",
+      "description": "（待填写：AI处理过程证据说明）",
+      "path": "04_ai_process/AI沟通过程记录.md"
+    }
+  ]
+}

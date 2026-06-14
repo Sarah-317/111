@@ -1,0 +1,261 @@
+[
+  {
+    "id": "MAT001-1",
+    "projectId": "P001",
+    "name": "项目立项书",
+    "isComplete": true,
+    "category": "立项材料"
+  },
+  {
+    "id": "MAT001-2",
+    "projectId": "P001",
+    "name": "需求确认单",
+    "isComplete": true,
+    "category": "需求材料"
+  },
+  {
+    "id": "MAT001-3",
+    "projectId": "P001",
+    "name": "验收报告",
+    "isComplete": true,
+    "category": "验收材料"
+  },
+  {
+    "id": "MAT001-4",
+    "projectId": "P001",
+    "name": "成本结算单",
+    "isComplete": true,
+    "category": "财务材料"
+  },
+  {
+    "id": "MAT002-1",
+    "projectId": "P002",
+    "name": "项目立项书",
+    "isComplete": true,
+    "category": "立项材料"
+  },
+  {
+    "id": "MAT002-2",
+    "projectId": "P002",
+    "name": "需求确认单",
+    "isComplete": true,
+    "category": "需求材料"
+  },
+  {
+    "id": "MAT002-3",
+    "projectId": "P002",
+    "name": "最终验收版本",
+    "isComplete": false,
+    "category": "验收材料"
+  },
+  {
+    "id": "MAT002-4",
+    "projectId": "P002",
+    "name": "成本变更说明",
+    "isComplete": false,
+    "category": "财务材料"
+  },
+  {
+    "id": "MAT002-5",
+    "projectId": "P002",
+    "name": "客户确认函",
+    "isComplete": false,
+    "category": "验收材料"
+  },
+  {
+    "id": "MAT002-6",
+    "projectId": "P002",
+    "name": "中期检查记录",
+    "isComplete": false,
+    "category": "过程材料"
+  },
+  {
+    "id": "MAT003-1",
+    "projectId": "P003",
+    "name": "项目立项书",
+    "isComplete": true,
+    "category": "立项材料"
+  },
+  {
+    "id": "MAT003-2",
+    "projectId": "P003",
+    "name": "需求确认单",
+    "isComplete": true,
+    "category": "需求材料"
+  },
+  {
+    "id": "MAT003-3",
+    "projectId": "P003",
+    "name": "验收报告初稿",
+    "isComplete": true,
+    "category": "验收材料"
+  },
+  {
+    "id": "MAT003-4",
+    "projectId": "P003",
+    "name": "客户签字确认页",
+    "isComplete": false,
+    "category": "验收材料"
+  },
+  {
+    "id": "MAT004-1",
+    "projectId": "P004",
+    "name": "项目立项书",
+    "isComplete": true,
+    "category": "立项材料"
+  },
+  {
+    "id": "MAT004-2",
+    "projectId": "P004",
+    "name": "需求规格说明书",
+    "isComplete": true,
+    "category": "需求材料"
+  },
+  {
+    "id": "MAT004-3",
+    "projectId": "P004",
+    "name": "系统设计文档",
+    "isComplete": true,
+    "category": "技术材料"
+  },
+  {
+    "id": "MAT004-4",
+    "projectId": "P004",
+    "name": "测试计划",
+    "isComplete": true,
+    "category": "质量材料"
+  },
+  {
+    "id": "MAT005-1",
+    "projectId": "P005",
+    "name": "项目立项书",
+    "isComplete": true,
+    "category": "立项材料"
+  },
+  {
+    "id": "MAT005-2",
+    "projectId": "P005",
+    "name": "需求确认单",
+    "isComplete": true,
+    "category": "需求材料"
+  },
+  {
+    "id": "MAT005-3",
+    "projectId": "P005",
+    "name": "验收测试报告",
+    "isComplete": false,
+    "category": "验收材料"
+  },
+  {
+    "id": "MAT005-4",
+    "projectId": "P005",
+    "name": "变更审批单",
+    "isComplete": false,
+    "category": "变更材料"
+  },
+  {
+    "id": "MAT005-5",
+    "projectId": "P005",
+    "name": "交付物清单",
+    "isComplete": false,
+    "category": "验收材料"
+  },
+  {
+    "id": "MAT005-6",
+    "projectId": "P005",
+    "name": "延期说明文档",
+    "isComplete": false,
+    "category": "过程材料"
+  },
+  {
+    "id": "MAT006-1",
+    "projectId": "P006",
+    "name": "项目立项书",
+    "isComplete": true,
+    "category": "立项材料"
+  },
+  {
+    "id": "MAT006-2",
+    "projectId": "P006",
+    "name": "需求确认单",
+    "isComplete": true,
+    "category": "需求材料"
+  },
+  {
+    "id": "MAT006-3",
+    "projectId": "P006",
+    "name": "验收报告",
+    "isComplete": true,
+    "category": "验收材料"
+  },
+  {
+    "id": "MAT006-4",
+    "projectId": "P006",
+    "name": "成本结算单",
+    "isComplete": true,
+    "category": "财务材料"
+  },
+  {
+    "id": "MAT007-1",
+    "projectId": "P007",
+    "name": "项目立项书",
+    "isComplete": true,
+    "category": "立项材料"
+  },
+  {
+    "id": "MAT007-2",
+    "projectId": "P007",
+    "name": "需求规格说明书",
+    "isComplete": true,
+    "category": "需求材料"
+  },
+  {
+    "id": "MAT007-3",
+    "projectId": "P007",
+    "name": "系统架构设计文档",
+    "isComplete": true,
+    "category": "技术材料"
+  },
+  {
+    "id": "MAT007-4",
+    "projectId": "P007",
+    "name": "数据质量校验规则文档",
+    "isComplete": false,
+    "category": "质量材料"
+  },
+  {
+    "id": "MAT007-5",
+    "projectId": "P007",
+    "name": "阶段性交付确认",
+    "isComplete": false,
+    "category": "验收材料"
+  },
+  {
+    "id": "MAT008-1",
+    "projectId": "P008",
+    "name": "项目立项书",
+    "isComplete": true,
+    "category": "立项材料"
+  },
+  {
+    "id": "MAT008-2",
+    "projectId": "P008",
+    "name": "需求确认单",
+    "isComplete": true,
+    "category": "需求材料"
+  },
+  {
+    "id": "MAT008-3",
+    "projectId": "P008",
+    "name": "CRM流程设计文档",
+    "isComplete": true,
+    "category": "技术材料"
+  },
+  {
+    "id": "MAT008-4",
+    "projectId": "P008",
+    "name": "移动端适配方案",
+    "isComplete": false,
+    "category": "需求材料"
+  }
+]
